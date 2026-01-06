@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Someo Parichha | Data Science Enthusiast</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #f5f7fb; color: #333; transition: background 0.3s, color 0.3s; }
+    body.dark { background: #121212; color: #eaeaea; }
+    header { background: #0a2540; color: white; padding: 60px 20px; text-align: center; }
+    body.dark header { background: #1f1f1f; }
+    header h1 { font-size: 2.5rem; animation: fadeInDown 1s ease; }
+    header p { font-size: 1.2rem; margin-top: 10px; animation: fadeInUp 1s ease; }
+    nav { background: white; padding: 10px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; }
+    body.dark nav { background: #1e1e1e; }
+    nav a { margin: 0 15px; text-decoration: none; color: #0a2540; font-weight: 500; }
+    body.dark nav a { color: #eaeaea; }
+    section { padding: 50px 20px; max-width: 900px; margin: auto; animation: fadeIn 1.2s ease; }
+    h2 { margin-bottom: 20px; color: #0a2540; }
+    body.dark h2 { color: #90caf9; }
+    .skills span { display: inline-block; background: #e3ecff; padding: 8px 15px; border-radius: 20px; margin: 5px; }
+    body.dark .skills span { background: #2a2a2a; }
+    .project { background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+    body.dark .project { background: #1e1e1e; }
+    footer { background: #0a2540; color: white; text-align: center; padding: 20px; }
+    body.dark footer { background: #1f1f1f; }
+    a.btn { display: inline-block; background: #0a2540; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; margin-top: 15px; }
+    .toggle { position: fixed; right: 20px; bottom: 20px; background: #0a2540; color: white; border: none; padding: 10px 15px; border-radius: 50px; cursor: pointer; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body><header>
+  <h1>Someo Parichha</h1>
+  <p>Data Science Enthusiast</p>
+  <a class="btn" href="https://www.linkedin.com/in/someo-parichha" target="_blank">LinkedIn Profile</a>
+  <a class="btn" href="#" style="margin-left:10px;">Download Resume</a>
+</header><nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav><section id="about">
+  <h2>About Me</h2>
+  <p>I am a Data Science Enthusiast passionate about learning data analysis, machine learning, and real-world problem solving. I enjoy exploring datasets, gaining insights, and continuously improving my technical skills.</p>
+</section><section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Python</span>
+    <span>Data Analysis</span>
+    <span>Machine Learning</span>
+    <span>Pandas</span>
+    <span>NumPy</span>
+    <span>SQL</span>
+    <span>Statistics</span>
+  </div>
+</section><section id="projects">
+  <h2>Projects</h2>
+  <div class="project">
+    <h3>Data Analysis Project</h3>
+    <p>Performed data cleaning, visualization, and insights generation using Python libraries.</p>
+  </div>
+  <div class="project">
+    <h3>Machine Learning Model</h3>
+    <p>Built a basic predictive model using supervised learning techniques.</p>
+  </div>
+</section><section id="contact">
+  <h2>Contact</h2>
+  <p>Email: yourname@email.com</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/someo-parichha" target="_blank">someo-parichha</a></p>
+</section><footer>
+  <p>© 2026 Someo Parichha | Portfolio</p>
+</footer><button class="toggle" onclick="toggleDark()">🌙 Dark</button>
+
+<script>
+  function toggleDark() {
+    document.body.classList.toggle('dark');
+  }
+</script></body>
+</html>
